@@ -54,7 +54,7 @@ function render() {
   button.hidden = !valid;
   if (valid) {
     const app = 'gaadibook://invite?code=' + encodeURIComponent(code);
-    const fallback = 'https://gaadibook.github.io/join/?lang=' + lang + '&missing=1#' + code;
+    const fallback = location.origin + '/join/?lang=' + lang + '&missing=1#' + code;
     button.href = /Android/i.test(navigator.userAgent)
       ? 'intent://invite?code=' + code + '#Intent;scheme=gaadibook;package=com.gaadibook.gaadibook_app;S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end'
       : app;
