@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /join/
+
+Sitemap: https://gaadibook.app/sitemap.xml
+
